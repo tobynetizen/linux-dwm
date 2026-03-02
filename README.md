@@ -11,3 +11,6 @@ To install this patch, navigate to your source directory for DWM, and run the fo
 patch config.def.h < dwm-nord.diff
 patch dwm.c < dwm-gaps.diff
 ```
+
+## License
+[CC0-1.0](https://raw.githubusercontent.com/tobynetizen/linux-dwm/refs/heads/main/LICENSE)
